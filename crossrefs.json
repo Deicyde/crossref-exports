@@ -1,4 +1,4 @@
-{"generated": "2026-11-29T20:52:21Z",
+{"generated": "2026-11-29T21:48:26Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -456,7 +456,7 @@
      "db": "stacks",
      "comment": "third part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 546,
+   "line": 558,
    "decl": "Algebra.IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HB",
@@ -676,7 +676,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 629,
+   "line": 641,
    "decl": "Algebra.isSeparable_tower_top_of_isSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BIF",
@@ -4443,7 +4443,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 536,
+   "line": 548,
    "decl": "IsSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09H2",
@@ -4451,7 +4451,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 621,
+   "line": 633,
    "decl": "IsSeparable.tower_top"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q571124",
@@ -5548,7 +5548,7 @@
      "db": "stacks",
      "comment": "first part"}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 41,
+   "line": 44,
    "decl": "Polynomial.Separable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HV",
@@ -5589,7 +5589,7 @@
      "comment":
      "Here we only require `f` splits instead of `K` is algebraically closed."}],
    "module": "Mathlib.FieldTheory.Separable",
-   "line": 460,
+   "line": 463,
    "decl": "Polynomial.nodup_aroots_iff_of_splits"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1003025",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "4e540a0610e1e665df8a30baca5c422d8e93c6c8"}
+ "commit": "39b53a91886df74230689f0c58f4083a797a1aac"}
