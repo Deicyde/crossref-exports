@@ -1,4 +1,4 @@
-{"generated": "2026-11-28T10:34:12Z",
+{"generated": "2026-11-29T20:52:21Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2990,7 +2990,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 413,
+   "line": 402,
    "decl": "CommRing"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0900",
@@ -4130,7 +4130,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 437,
+   "line": 426,
    "decl": "IsDomain"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q845060",
@@ -5905,7 +5905,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Algebra.Ring.Defs",
-   "line": 146,
+   "line": 135,
    "decl": "Ring"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/02MD",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "2e28b0fae98fcf4d2eefa18bddfc7462e7981f0b"}
+ "commit": "4e540a0610e1e665df8a30baca5c422d8e93c6c8"}
