@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T18:50:33Z",
+{"generated": "2026-11-30T20:04:29Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -472,7 +472,7 @@
      "db": "stacks",
      "comment": "Part 1"}],
    "module": "Mathlib.FieldTheory.TranscendentalSeparable",
-   "line": 34,
+   "line": 36,
    "decl": "Algebra.IsSeparablyGenerated"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TB",
@@ -496,7 +496,7 @@
      "db": "stacks",
      "comment": "Part 2, called separable in the Stacks project."}],
    "module": "Mathlib.FieldTheory.TranscendentalSeparable",
-   "line": 71,
+   "line": 73,
    "decl": "Algebra.IsTranscendentalSeparable"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PL",
@@ -5861,7 +5861,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Complex.Exponential",
-   "line": 82,
+   "line": 84,
    "decl": "Real.exp"},
   {"refs":
    [{"url": "https://oeis.org/A001622",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "5780ca6d312a579165324de76d459a0a57651f4f"}
+ "commit": "8189cb0d0154bd40af2f8a78dfaa420489b5c505"}
