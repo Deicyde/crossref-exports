@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T07:41:16Z",
+{"generated": "2026-11-30T11:26:32Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3784,7 +3784,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.InnerProductSpace.Defs",
-   "line": 111,
+   "line": 113,
    "decl": "InnerProductSpace"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q203484",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "8808f888cc3d9877214d47ddc9311e972e138a07"}
+ "commit": "2446d631e90645eb3fd41d319559133852a09af4"}
