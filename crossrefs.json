@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T16:01:26Z",
+{"generated": "2026-11-30T16:40:12Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4623,7 +4623,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.LucasLehmer",
-   "line": 157,
+   "line": 160,
    "decl": "LucasLehmer.s"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q44337",
@@ -6974,7 +6974,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.LucasLehmer",
-   "line": 584,
+   "line": 587,
    "decl": "lucas_lehmer_sufficiency"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/03GE",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "92ac5b105c40dbce136526a6fc8256d5ea58f558"}
+ "commit": "34810f25838d9e6f1cb64986f4bf2bb4ce25965f"}
