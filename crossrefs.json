@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T02:14:17Z",
+{"generated": "2026-11-30T03:04:59Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2567,7 +2567,7 @@
      "db": "stacks",
      "comment": "The map `pr₀*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 612,
+   "line": 609,
    "decl": "CategoryTheory.Presheaf.firstMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2575,7 +2575,7 @@
      "db": "stacks",
      "comment": "The middle object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 591,
+   "line": 588,
    "decl": "CategoryTheory.Presheaf.firstObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2583,7 +2583,7 @@
      "db": "stacks",
      "comment": "The left morphism the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 597,
+   "line": 594,
    "decl": "CategoryTheory.Presheaf.forkMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2591,7 +2591,7 @@
      "db": "stacks",
      "comment": "The map `pr₁*` there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 617,
+   "line": 614,
    "decl": "CategoryTheory.Presheaf.secondMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -2599,7 +2599,7 @@
      "db": "stacks",
      "comment": "The rightmost object of the fork diagram there."}],
    "module": "Mathlib.CategoryTheory.Sites.Sheaf",
-   "line": 606,
+   "line": 603,
    "decl": "CategoryTheory.Presheaf.secondObj"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00VM",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "ca92e4c09fc1290cfdad3a21676c8b18bea5323e"}
+ "commit": "af798d578731413b44689948db4669bd16a8aad9"}
