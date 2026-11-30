@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T17:47:08Z",
+{"generated": "2026-11-30T18:50:33Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5428,7 +5428,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.NumberTheory.NumberField.Basic",
-   "line": 106,
+   "line": 109,
    "decl": "NumberField.RingOfIntegers"},
   {"refs":
    [{"url": "https://oeis.org/A005408",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "9d0902af463b74b88d2b46f1d4efe3598f0dfd04"}
+ "commit": "5780ca6d312a579165324de76d459a0a57651f4f"}
