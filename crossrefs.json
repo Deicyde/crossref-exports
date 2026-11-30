@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T11:26:32Z",
+{"generated": "2026-11-30T16:01:26Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -14,7 +14,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 263,
+   "line": 267,
    "decl": "AddAction.sum_card_fixedBy_eq_card_orbits_mul_card_addGroup"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q181296",
@@ -2510,7 +2510,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Comma.Over.Basic",
-   "line": 39,
+   "line": 43,
    "decl": "CategoryTheory.Over"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001G",
@@ -2518,7 +2518,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Comma.Over.Basic",
-   "line": 176,
+   "line": 210,
    "decl": "CategoryTheory.Over.forget"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/001G",
@@ -2526,7 +2526,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.CategoryTheory.Comma.Over.Basic",
-   "line": 197,
+   "line": 231,
    "decl": "CategoryTheory.Over.map"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BN4",
@@ -2958,7 +2958,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Complex.Circle",
-   "line": 52,
+   "line": 56,
    "decl": "Circle"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q912083",
@@ -5112,7 +5112,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.GroupTheory.GroupAction.Quotient",
-   "line": 267,
+   "line": 271,
    "decl": "MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group"},
   {"refs":
    [{"url": "https://oeis.org/A005101",
@@ -6632,7 +6632,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Analysis.Normed.Module.HahnBanach",
-   "line": 43,
+   "line": 47,
    "decl": "exists_extension_norm_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00OW",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "2446d631e90645eb3fd41d319559133852a09af4"}
+ "commit": "92ac5b105c40dbce136526a6fc8256d5ea58f558"}
