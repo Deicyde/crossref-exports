@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T16:40:12Z",
+{"generated": "2026-11-30T17:04:53Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5376,7 +5376,7 @@
      "db": "oeis",
      "comment": "the sequence skips `n = 0`"}],
    "module": "Mathlib.Data.Nat.Totient",
-   "line": 39,
+   "line": 40,
    "decl": "Nat.totient"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HM",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "34810f25838d9e6f1cb64986f4bf2bb4ce25965f"}
+ "commit": "e5c22707fb09aec4979c1180a35373a7ad3c365a"}
