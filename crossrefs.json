@@ -1,4 +1,4 @@
-{"generated": "2026-11-30T03:04:59Z",
+{"generated": "2026-11-30T07:41:16Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -4138,7 +4138,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Order.Filter.Extr",
-   "line": 121,
+   "line": 117,
    "decl": "IsExtrOn"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FJ",
@@ -7182,4 +7182,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "af798d578731413b44689948db4669bd16a8aad9"}
+ "commit": "8808f888cc3d9877214d47ddc9311e972e138a07"}
