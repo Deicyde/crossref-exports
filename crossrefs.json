@@ -1,4 +1,4 @@
-{"generated": "2026-12-01T11:35:00Z",
+{"generated": "2026-12-01T19:34:00Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6001,7 +6001,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.RootSystem.WeylGroup",
-   "line": 58,
+   "line": 61,
    "decl": "RootPairing.weylGroup"},
   {"refs":
    [{"url": "https://kerodon.net/tag/02MG",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "b45695272517b829e78c16232d72630858fcf690"}
+ "commit": "f519ab264093d9f0f31df33f6a891e66bee75d00"}
