@@ -1,4 +1,4 @@
-{"generated": "2026-12-01T19:34:00Z",
+{"generated": "2026-12-01T22:14:03Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -126,7 +126,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
-   "line": 916,
+   "line": 918,
    "decl": "AffineSubspace.Parallel"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09HR",
@@ -3848,7 +3848,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
-   "line": 499,
+   "line": 504,
    "decl": "IntermediateField.adjoin.finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G1",
@@ -3856,7 +3856,7 @@
      "db": "stacks",
      "comment": "Algebraic case"}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
-   "line": 427,
+   "line": 432,
    "decl": "IntermediateField.adjoinRootEquivAdjoin"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GQ",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "f519ab264093d9f0f31df33f6a891e66bee75d00"}
+ "commit": "a8bc52bfdac5ce105f300fe97f3ce4a94f95520e"}
