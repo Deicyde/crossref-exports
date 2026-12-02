@@ -1,4 +1,4 @@
-{"generated": "2026-12-02T05:55:40Z",
+{"generated": "2026-12-02T08:15:09Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3832,7 +3832,7 @@
      "db": "stacks",
      "comment": "second part"}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Defs",
-   "line": 685,
+   "line": 697,
    "decl": "IntermediateField.FG"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09FZ",
@@ -3848,7 +3848,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
-   "line": 504,
+   "line": 501,
    "decl": "IntermediateField.adjoin.finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G1",
@@ -3856,7 +3856,7 @@
      "db": "stacks",
      "comment": "Algebraic case"}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
-   "line": 432,
+   "line": 429,
    "decl": "IntermediateField.adjoinRootEquivAdjoin"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GQ",
@@ -4583,7 +4583,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 115,
+   "line": 120,
    "decl": "LocalSubring.exists_le_valuationSubring"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/090P",
@@ -4591,7 +4591,7 @@
      "db": "stacks",
      "comment": "part (2)"}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 173,
+   "line": 178,
    "decl": "LocalSubring.exists_le_valuationSubring_of_isIntegrallyClosedIn"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00IB",
@@ -4599,7 +4599,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 92,
+   "line": 97,
    "decl": "LocalSubring.exists_valuationRing_of_isMax"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00I9",
@@ -4607,7 +4607,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.LocalRing.LocalSubring",
-   "line": 70,
+   "line": 74,
    "decl": "LocalSubring.instPartialOrder"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00IC",
@@ -4615,7 +4615,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 62,
+   "line": 67,
    "decl": "LocalSubring.mem_of_isMax_of_isIntegral"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UI",
@@ -6292,7 +6292,7 @@
      "db": "stacks",
      "comment": "part (1)"}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 156,
+   "line": 161,
    "decl": "Subring.exists_le_valuationSubring_of_isIntegrallyClosedIn"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0B31",
@@ -6479,7 +6479,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Valuation.LocalSubring",
-   "line": 78,
+   "line": 83,
    "decl": "ValuationSubring.isMax_toLocalSubring"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q1",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "ba6635ca73c5007be37ab761ef36f1ac3faacab5"}
+ "commit": "3e035539015f304c40b0211a77a5ccff2c4a1f42"}
