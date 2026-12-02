@@ -1,4 +1,4 @@
-{"generated": "2026-12-02T08:15:09Z",
+{"generated": "2026-12-02T13:36:36Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -618,7 +618,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 665,
+   "line": 666,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00Q9",
@@ -626,7 +626,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 642,
+   "line": 643,
    "decl": "Algebra.ZariskisMainProperty.of_finiteType_of_weaklyQuasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UH",
@@ -692,7 +692,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 455,
+   "line": 456,
    "decl": "Algebra.not_isStronglyTranscendental_of_quasiFiniteAt"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PM",
@@ -6487,7 +6487,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 354,
+   "line": 355,
    "decl":
    "_private.Mathlib.RingTheory.ZariskisMainTheorem.0.Algebra.not_isStronglyTranscendental_of_weaklyQuasiFiniteAt_of_isDomain_aux"},
   {"refs":
@@ -6664,7 +6664,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 195,
+   "line": 196,
    "decl":
    "exists_isIntegral_leadingCoeff_pow_smul_sub_of_isIntegralElem_of_mul_mem_range"},
   {"refs":
@@ -6673,7 +6673,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 182,
+   "line": 183,
    "decl": "exists_isIntegral_sub_of_isIntegralElem_of_mul_mem_range"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1119050",
@@ -6707,7 +6707,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 237,
+   "line": 238,
    "decl": "exists_leadingCoeff_pow_smul_mem_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PY",
@@ -6715,7 +6715,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 268,
+   "line": 269,
    "decl": "exists_leadingCoeff_pow_smul_mem_radical_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/004W",
@@ -6958,7 +6958,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.ZariskisMainTheorem",
-   "line": 301,
+   "line": 302,
    "decl": "isStronglyTranscendental_mk_radical_conductor"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030H",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "3e035539015f304c40b0211a77a5ccff2c4a1f42"}
+ "commit": "732c803ed57eac34b8c1740b6e28f57adf134410"}
