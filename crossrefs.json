@@ -1,4 +1,4 @@
-{"generated": "2026-12-01T22:14:03Z",
+{"generated": "2026-12-02T05:55:40Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6775,7 +6775,7 @@
      "db": "oeis",
      "comment": "denominators; the sequence skips `n = 0`"}],
    "module": "Mathlib.NumberTheory.Harmonic.Defs",
-   "line": 26,
+   "line": 28,
    "decl": "harmonic"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q190546",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "a8bc52bfdac5ce105f300fe97f3ce4a94f95520e"}
+ "commit": "ba6635ca73c5007be37ab761ef36f1ac3faacab5"}
