@@ -1,4 +1,4 @@
-{"generated": "2026-12-03T12:10:36Z",
+{"generated": "2026-12-03T18:28:47Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -376,7 +376,7 @@
      "db": "stacks",
      "comment": "Algebraic extensions"}],
    "module": "Mathlib.RingTheory.Algebraic.Defs",
-   "line": 71,
+   "line": 79,
    "decl": "Algebra.IsAlgebraic"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09GK",
@@ -3046,7 +3046,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 53,
+   "line": 54,
    "decl": "Complex.besselJ"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.4.E1",
@@ -3054,7 +3054,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 82,
+   "line": 83,
    "decl": "Complex.besselJ_neg_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/4.14.E2",
@@ -3142,7 +3142,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 140,
+   "line": 141,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_add_one"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3150,7 +3150,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 181,
+   "line": 182,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_add_one_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3158,7 +3158,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 159,
+   "line": 160,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_sub_one"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E2",
@@ -3166,7 +3166,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 186,
+   "line": 187,
    "decl": "Complex.mul_deriv_besselJ_eq_besselJ_sub_one_int"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G0",
@@ -3222,7 +3222,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 164,
+   "line": 165,
    "decl": "Complex.two_mul_deriv_besselJ"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E1",
@@ -3230,7 +3230,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 172,
+   "line": 173,
    "decl": "Complex.two_mul_deriv_besselJ_int"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/10.6.E1",
@@ -3238,7 +3238,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.SpecialFunctions.Bessel",
-   "line": 121,
+   "line": 122,
    "decl": "Complex.two_mul_self_mul_besselJ"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q1148456",
@@ -4567,7 +4567,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.SesquilinearForm.Basic",
-   "line": 790,
+   "line": 813,
    "decl": "LinearMap.BilinForm.apply_mul_apply_le_of_forall_zero_le"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q364089",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "81f44aafd59c559a5f0474bfed4f95187cd79b39"}
+ "commit": "ac517028e5932afa9576f4f85392299ea1431407"}
