@@ -1,4 +1,4 @@
-{"generated": "2026-12-02T19:53:49Z",
+{"generated": "2026-12-03T12:10:36Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -134,7 +134,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.Algebra.Algebra.Equiv",
-   "line": 736,
+   "line": 722,
    "decl": "AlgEquiv.aut"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0BME",
@@ -183,7 +183,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 310,
+   "line": 308,
    "decl": "Algebra.Extension.formallySmooth_iff_split_injection"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0561",
@@ -216,7 +216,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 289,
+   "line": 287,
    "decl": "Algebra.FormallySmooth.iff_split_injection"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/031L",
@@ -529,7 +529,7 @@
      "comment":
      "In the stacks project, the definition of smooth is completely different, and tag\n<https://stacks.math.columbia.edu/tag/00TN> proves that their definition is equivalent to this."}],
    "module": "Mathlib.RingTheory.Smooth.Basic",
-   "line": 538,
+   "line": 536,
    "decl": "Algebra.Smooth"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00TP",
@@ -4330,7 +4330,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.GDelta.Basic",
-   "line": 286,
+   "line": 284,
    "decl": "IsMeagre"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q582271",
@@ -4362,7 +4362,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.GDelta.Basic",
-   "line": 197,
+   "line": 195,
    "decl": "IsNowhereDense"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q213363",
@@ -4904,7 +4904,7 @@
      "db": "stacks",
      "comment": "(1) → (2)"}],
    "module": "Mathlib.RingTheory.Flat.EquationalCriterion",
-   "line": 286,
+   "line": 283,
    "decl": "Module.Flat.projective_of_finitePresentation"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HK",
@@ -7107,7 +7107,7 @@
      "db": "wikidata",
      "comment": ""}],
    "module": "Mathlib.Topology.GDelta.Basic",
-   "line": 166,
+   "line": 164,
    "decl": "residual"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q187235",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "c244b87e6582f122a72d75c79bf49bc55b49be1f"}
+ "commit": "81f44aafd59c559a5f0474bfed4f95187cd79b39"}
