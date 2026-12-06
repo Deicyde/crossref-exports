@@ -1,4 +1,4 @@
-{"generated": "2026-12-05T17:21:18Z",
+{"generated": "2026-12-06T13:45:27Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5969,7 +5969,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Finiteness.Defs",
-   "line": 174,
+   "line": 178,
    "decl": "RingHom.Finite"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00GK",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "31f0af0714d3984ce17553584cc08a7be6bbbbbf"}
+ "commit": "b9f574942dafd657c030219c419bcc08f20663b6"}
