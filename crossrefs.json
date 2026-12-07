@@ -1,4 +1,4 @@
-{"generated": "2026-12-06T13:45:27Z",
+{"generated": "2026-12-07T01:59:20Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -2391,7 +2391,7 @@
      "comment":
      "The stacks project lemma is for the special case of ind-étale ring homomorphisms."}],
    "module": "Mathlib.CategoryTheory.MorphismProperty.Ind",
-   "line": 186,
+   "line": 184,
    "decl":
    "CategoryTheory.MorphismProperty.IsStableUnderComposition.ind_of_preIndSpreads"},
   {"refs":
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "b9f574942dafd657c030219c419bcc08f20663b6"}
+ "commit": "9e3f50cee74e39a8624033ee60bc6f89e39b5f55"}
