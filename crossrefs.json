@@ -1,4 +1,4 @@
-{"generated": "2026-12-08T22:29:18Z",
+{"generated": "2026-12-08T22:59:33Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -3078,7 +3078,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.Complex.Trigonometric",
-   "line": 281,
+   "line": 283,
    "decl": "Complex.cosh_sq_sub_sinh_sq"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/4.35.E27",
@@ -3086,7 +3086,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.Complex.Trigonometric",
-   "line": 293,
+   "line": 295,
    "decl": "Complex.cosh_two_mul"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/4.14.E7",
@@ -3198,7 +3198,7 @@
      "db": "dlmf",
      "comment": ""}],
    "module": "Mathlib.Analysis.Complex.Trigonometric",
-   "line": 296,
+   "line": 298,
    "decl": "Complex.sinh_two_mul"},
   {"refs":
    [{"url": "https://dlmf.nist.gov/4.14.E4",
@@ -3848,7 +3848,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
-   "line": 501,
+   "line": 487,
    "decl": "IntermediateField.adjoin.finrank"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/09G1",
@@ -5476,7 +5476,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.SetTheory.Cardinal.Regular",
-   "line": 103,
+   "line": 113,
    "decl": "Ordinal.exists_lt_cof"},
   {"refs":
    [{"url": "https://www.wikidata.org/wiki/Q311627",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "6ac5f8c0c080241a2bb1a2241cbb1d5a067e4cd7"}
+ "commit": "57cac5d034add8ba3468a3ebb092429132080366"}
