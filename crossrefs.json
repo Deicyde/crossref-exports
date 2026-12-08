@@ -1,4 +1,4 @@
-{"generated": "2026-12-07T01:59:20Z",
+{"generated": "2026-12-08T18:04:57Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -6974,7 +6974,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.LinearAlgebra.LinearIndependent.Lemmas",
-   "line": 478,
+   "line": 431,
    "decl": "linearIndependent_algHom_toLinearMap"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/0CKL",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "9e3f50cee74e39a8624033ee60bc6f89e39b5f55"}
+ "commit": "b95917ccb4796a5c19f48069ecc5e4994cd1cb72"}
