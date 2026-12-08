@@ -1,4 +1,4 @@
-{"generated": "2026-12-08T20:47:47Z",
+{"generated": "2026-12-08T22:29:18Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -167,7 +167,7 @@
      "db": "stacks",
      "comment": "(8)"}],
    "module": "Mathlib.RingTheory.Smooth.NoetherianDescent",
-   "line": 288,
+   "line": 289,
    "decl": "Algebra.Etale.exists_subalgebra_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08WD",
@@ -175,7 +175,7 @@
      "db": "stacks",
      "comment": "(3) => (1)"}],
    "module": "Mathlib.RingTheory.Smooth.Fiber",
-   "line": 245,
+   "line": 247,
    "decl": "Algebra.Etale.of_formallyUnramified_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/031I",
@@ -256,7 +256,7 @@
      "db": "stacks",
      "comment": "(1)"}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.LocalizationAway",
-   "line": 200,
+   "line": 201,
    "decl": "Algebra.Generators.cotangentCompLocalizationAwayEquiv"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07CF",
@@ -264,7 +264,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.Basis",
-   "line": 361,
+   "line": 362,
    "decl": "Algebra.Generators.exists_presentation_of_basis_cotangent"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/07CF",
@@ -272,7 +272,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.Basis",
-   "line": 412,
+   "line": 413,
    "decl": "Algebra.Generators.exists_presentation_of_free_cotangent"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/08JZ",
@@ -280,7 +280,7 @@
      "db": "stacks",
      "comment": "part of (1)"}],
    "module": "Mathlib.RingTheory.Extension.Cotangent.LocalizationAway",
-   "line": 128,
+   "line": 129,
    "decl": "Algebra.Generators.liftBaseChange_injective_of_isLocalizationAway"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -288,7 +288,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 560,
+   "line": 561,
    "decl": "Algebra.H1Cotangent.exact_liftBaseChange_map_of_flat"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -296,7 +296,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 545,
+   "line": 546,
    "decl": "Algebra.H1Cotangent.exact_map_δ"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00S2",
@@ -304,7 +304,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Kaehler.JacobiZariski",
-   "line": 553,
+   "line": 554,
    "decl": "Algebra.H1Cotangent.exact_δ_mapBaseChange"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00HV",
@@ -432,7 +432,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Unramified.LocalStructure",
-   "line": 376,
+   "line": 377,
    "decl": "Algebra.IsEtaleAt.exists_isStandardEtale"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030T",
@@ -488,7 +488,7 @@
      "db": "stacks",
      "comment": "We require the whole fiber to be smooth instead"}],
    "module": "Mathlib.RingTheory.Smooth.Fiber",
-   "line": 192,
+   "line": 194,
    "decl": "Algebra.IsSmoothAt.of_formallySmooth_fiber"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/030O",
@@ -537,7 +537,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Smooth.NoetherianDescent",
-   "line": 262,
+   "line": 263,
    "decl": "Algebra.Smooth.exists_finiteType"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00T7",
@@ -578,7 +578,7 @@
      "comment":
      "Note that the Stacks project has a different definition of unramified, and tag\n<https://stacks.math.columbia.edu/tag/00UU> shows that their definition is the same as this one."}],
    "module": "Mathlib.RingTheory.Unramified.Basic",
-   "line": 354,
+   "line": 355,
    "decl": "Algebra.Unramified"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/092B",
@@ -643,7 +643,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Etale.QuasiFinite",
-   "line": 611,
+   "line": 615,
    "decl":
    "Algebra.exists_etale_completeOrthogonalIdempotents_forall_liesOver_eq"},
   {"refs":
@@ -652,7 +652,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.Etale.QuasiFinite",
-   "line": 379,
+   "line": 381,
    "decl": "Algebra.exists_etale_isIdempotentElem_forall_liesOver_eq"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00UW",
@@ -6656,7 +6656,7 @@
      "db": "stacks",
      "comment": ""}],
    "module": "Mathlib.RingTheory.NoetherNormalization",
-   "line": 282,
+   "line": 289,
    "decl": "exists_integral_inj_algHom_of_fg"},
   {"refs":
    [{"url": "https://stacks.math.columbia.edu/tag/00PV",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "bae5e3305f144d54ac10d82db138a2078dd22e2f"}
+ "commit": "6ac5f8c0c080241a2bb1a2241cbb1d5a067e4cd7"}
