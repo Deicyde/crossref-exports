@@ -1,4 +1,4 @@
-{"generated": "2026-12-08T22:59:33Z",
+{"generated": "2026-12-09T07:43:13Z",
  "entries":
  [{"refs":
    [{"url": "https://www.wikidata.org/wiki/Q288465",
@@ -5320,7 +5320,7 @@
      "db": "oeis",
      "comment": ""}],
    "module": "Mathlib.Data.Nat.Choose.Basic",
-   "line": 378,
+   "line": 381,
    "decl": "Nat.multichoose"},
   {"refs":
    [{"url": "https://oeis.org/A230980",
@@ -7198,4 +7198,4 @@
    "module": "Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis",
    "line": 546,
    "decl": "trdeg_add_eq"}],
- "commit": "57cac5d034add8ba3468a3ebb092429132080366"}
+ "commit": "f66ebd6f4f7254764991729e41ce99ba041944bc"}
