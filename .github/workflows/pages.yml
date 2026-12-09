@@ -1,7 +1,8 @@
 name: Deploy to GitHub Pages
 
-# Builds the redirect site from crossrefs.json and publishes it to GitHub Pages.
-# Runs on every push to master (including the automated crossrefs.json updates
+# Builds the redirect site from citations.jsonl (or crossrefs.json, without it) and
+# publishes it to GitHub Pages.
+# Runs on every push to master (including the automated citations.jsonl and crossrefs.json updates
 # pushed from mathlib4, which use a GitHub App token and therefore trigger this
 # workflow), and can be run manually with a dry-run that builds without deploying.
 
